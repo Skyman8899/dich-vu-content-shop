@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Viết bài Facebook bán hàng, kịch bản video ngắn và nội dung trang giới thiệu sản phẩm cho shop nhỏ, quán ăn, spa tại Việt Nam. Lê Xuân Tuấn Anh, 3+ năm viết lách, nhận làm online toàn quốc.">
+<meta name="robots" content="noindex">
+<title>Viết bài Facebook, kịch bản video ngắn cho shop nhỏ | Lê Xuân Tuấn Anh</title>
+<style>
+  :root{
+    --bg:#fbf7f1; --paper:#ffffff; --ink:#23201c; --muted:#665f56; --line:#e8dfd2;
+    --accent:#b4472a; --accent-dark:#8e341c; --accent-soft:#f8e9e1;
+    --green:#2f5d50; --green-soft:#e6efeb; --zalo:#0068ff;
+    --radius:16px; --shadow:0 6px 24px rgba(60,40,20,.07);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+  img,svg{max-width:100%}
+  body{overflow-x:hidden}
+  *{overflow-wrap:break-word}
+  a{color:var(--accent-dark)}
+  .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+  h1,h2,h3{line-height:1.25;margin:0 0 .5em}
+  h1{font-size:clamp(30px,5.2vw,50px);letter-spacing:-.01em}
+  h2{font-size:clamp(25px,3.6vw,36px)}
+  h3{font-size:20px}
+  p{margin:0 0 1em}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--muted)}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+
+  /* header */
+  header.top{position:sticky;top:0;z-index:20;background:rgba(251,247,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+  .brand{font-weight:800;text-decoration:none;color:var(--ink);font-size:17px}
+  .brand span{color:var(--accent)}
+  nav.menu{display:flex;gap:22px;align-items:center}
+  nav.menu a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}
+  nav.menu a:hover{color:var(--accent)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px;font-weight:600;color:var(--ink)}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;line-height:1.2;cursor:pointer;transition:transform .12s ease,background .12s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-zalo{background:var(--zalo);color:#fff}
+  .btn-outline{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-light{background:#fff;color:var(--accent-dark)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* hero */
+  .hero{padding:64px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+  .hero-card h3{margin-bottom:12px}
+  .checklist{list-style:none;padding:0;margin:0}
+  .checklist li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
+  .checklist li:last-child{border-bottom:0}
+  .checklist li::before{content:"";position:absolute;left:4px;top:16px;width:12px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+  .meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .pill{background:var(--green-soft);color:var(--green);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+
+  section{padding:56px 0}
+  section.alt{background:#f4ede3}
+  .section-head{max-width:720px;margin-bottom:32px}
+
+  /* services */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .icon{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .icon svg{width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card p{color:var(--muted);margin:0}
+
+  /* packages */
+  .pkg{display:flex;flex-direction:column;position:relative}
+  .pkg.featured{border:2px solid var(--accent);box-shadow:var(--shadow)}
+  .tag{position:absolute;top:-14px;left:22px;background:var(--accent);color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px}
+  .price{font-size:34px;font-weight:800;color:var(--accent-dark);margin:4px 0 2px}
+  .price small{font-size:15px;font-weight:600;color:var(--muted)}
+  .pkg ul{padding-left:20px;margin:12px 0 16px}
+  .pkg li{margin-bottom:6px}
+  .turn{font-size:15px;background:var(--green-soft);color:var(--green);border-radius:10px;padding:8px 12px;font-weight:600;margin-top:auto}
+  .note{font-size:15px;color:var(--muted);margin-top:20px}
+
+  /* samples */
+  .samples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .post{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .post-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+  .avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;background:var(--green);flex:none}
+  .post-head .name{font-weight:700;font-size:15px;line-height:1.3}
+  .post-head .sub{font-size:13px;color:var(--muted)}
+  .badge{display:inline-block;background:#fff3d6;color:#7a5200;border:1px solid #f0d79a;border-radius:6px;font-size:12px;font-weight:700;padding:2px 8px;margin-left:auto;white-space:nowrap}
+  .post-body{padding:16px;white-space:pre-line;font-size:15.5px;line-height:1.6}
+  .post-foot{padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);margin-top:auto}
+
+  /* storyboard */
+  .script-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:22px}
+  .script-box .badge{margin-left:0}
+  .scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .scene{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .scene-time{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:8px;margin-bottom:8px}
+  .scene-time span{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .scene-time strong{color:var(--accent-dark);font-size:18px}
+  .scene dl{margin:0}
+  .scene dt{font-size:12.5px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.04em;margin-top:8px}
+  .scene dd{margin:2px 0 0;font-size:15px}
+  .scene dd.onscreen{font-weight:700}
+
+  /* process */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;padding:0;margin:0}
+  .steps li{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;counter-increment:s}
+  .steps li::before{content:counter(s);display:flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}
+  .steps strong{display:block;margin-bottom:4px}
+  .steps span{color:var(--muted);font-size:15px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .honest{background:var(--green-soft);border-radius:var(--radius);padding:22px}
+  .honest ul{margin:8px 0 0;padding-left:20px}
+
+  /* contact */
+  .cta{background:var(--accent);color:#fff;border-radius:24px;padding:44px 32px;text-align:center}
+  .cta p{color:#fbe9e2}
+  .cta .btn-row{justify-content:center}
+  .cta .contact-lines{margin-top:18px;font-size:15px}
+  .cta a.plain{color:#fff}
+  footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+
+
+  @media (max-width:900px){
+    .hero-grid,.about{grid-template-columns:1fr}
+    .grid-3,.samples,.scenes{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .menu-btn{display:inline-block}
+    nav.menu{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:12px 16px 18px;gap:14px}
+    nav.menu.open{display:flex}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    section{padding:44px 0}
+    .hero{padding:40px 0 32px}
+    .steps{grid-template-columns:1fr}
+    .btn-row .btn{width:100%}
+    .cta{padding:34px 20px}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Nội dung cho shop <span>· Tuấn Anh</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Điều hướng chính">
+      <a href="#dich-vu">Dịch vụ</a>
+      <a href="#goi">Bảng giá</a>
+      <a href="#bai-mau">Bài mẫu</a>
+      <a href="#video">Kịch bản video</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dành cho shop nhỏ, quán ăn, spa tại Việt Nam</span>
+        <h1>Shop có hàng tốt, nhưng <em>chưa có thời gian viết bài</em>?</h1>
+        <p class="lead">Mình viết bài Facebook bán hàng, kịch bản video ngắn và nội dung trang giới thiệu sản phẩm bằng tiếng Việt tự nhiên, đúng thông tin shop gửi. Shop chỉ cần gửi ảnh và vài thông tin thật, phần chữ để mình lo.</p>
+        <div class="btn-row">
+          <a class="btn btn-zalo" href="https://zalo.me/0328741357" target="_blank" rel="noopener">Nhắn Zalo 0328 741 357</a>
+          <a class="btn btn-outline" href="#bai-mau">Xem bài mẫu</a>
+        </div>
+        <div class="meta-row">
+          <span class="pill">3+ năm viết lách</span>
+          <span class="pill">Ở Thanh Hóa, nhận làm online toàn quốc</span>
+          <span class="pill">Giá rõ ràng theo gói</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Shop nhận được gì">
+        <h3>Shop nhận được gì?</h3>
+        <ul class="checklist">
+          <li>Bài đăng đọc tự nhiên như người bán đang nói chuyện với khách</li>
+          <li>Mô tả đủ thông tin khách hay hỏi: chất liệu, size, cách dùng, bảo quản</li>
+          <li>Kịch bản video ngắn chia từng cảnh, shop quay theo là được</li>
+          <li>Không viết câu quá đà kiểu “tốt nhất”, “số 1”, “100%”</li>
+          <li>Giao đúng hẹn, sửa theo góp ý của shop</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="dich-vu" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Dịch vụ</span>
+        <h2>Ba việc mình làm cho shop</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9h8M8 12h5"/></svg></div>
+          <h3>Bài Facebook bán hàng</h3>
+          <p>Bài đăng sản phẩm, bài giới thiệu shop, bài theo mùa hoặc dịp lễ. Mỗi bài có mở đầu dễ đọc, thông tin chính và lời mời nhắn tin rõ ràng.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3V9z"/></svg></div>
+          <h3>Kịch bản video ngắn</h3>
+          <p>Kịch bản 15–30 giây cho TikTok, Reels, Facebook: chia từng cảnh, chữ hiện trên màn hình và lời đọc. Nếu shop gửi ảnh hoặc clip, mình dựng giúp thành video hoàn chỉnh.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg></div>
+          <h3>Trang giới thiệu sản phẩm</h3>
+          <p>Nội dung mô tả cho trang sản phẩm trên website, Shopee hoặc TikTok Shop: điểm nổi bật, thông số, cách dùng, lưu ý. Chỗ nào chưa có thông tin, mình để trống để shop điền, không tự đoán.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="goi">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Bảng giá</span>
+        <h2>Ba gói, giá ghi rõ từ đầu</h2>
+        <p class="lead">Giá tính theo gói, không phát sinh thêm nếu shop không yêu cầu thêm nội dung.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card pkg">
+          <h3>Gói Khởi Đầu</h3>
+          <div class="price">300.000đ <small>/ gói</small></div>
+          <ul>
+            <li>5 bài Facebook bán hàng</li>
+            <li>2 mô tả sản phẩm cho website hoặc sàn</li>
+            <li>Sửa 1 vòng theo góp ý của shop</li>
+          </ul>
+          <div class="turn">Giao trong 2–3 ngày sau khi nhận đủ thông tin</div>
+        </article>
+        <article class="card pkg featured">
+          <span class="tag">Đủ bài + video</span>
+          <h3>Gói Bán Hàng</h3>
+          <div class="price">600.000đ <small>/ gói</small></div>
+          <ul>
+            <li>8 bài Facebook bán hàng</li>
+            <li>3 kịch bản video ngắn 15–30 giây, kèm chia cảnh</li>
+            <li>3 mô tả sản phẩm</li>
+            <li>Sửa 2 vòng</li>
+          </ul>
+          <div class="turn">Giao trong 4–5 ngày sau khi nhận đủ thông tin</div>
+        </article>
+        <article class="card pkg">
+          <h3>Gói Trọn Gói</h3>
+          <div class="price">1.000.000đ <small>/ gói</small></div>
+          <ul>
+            <li>12 bài Facebook bán hàng</li>
+            <li>4 kịch bản video ngắn</li>
+            <li>Dựng 2 video ngắn hoàn chỉnh từ ảnh/clip shop gửi</li>
+            <li>Nội dung 1 trang giới thiệu sản phẩm hoặc dịch vụ</li>
+            <li>Lịch đăng bài gợi ý cho 2 tuần</li>
+            <li>Sửa 2 vòng</li>
+          </ul>
+          <div class="turn">Giao trong 6–7 ngày sau khi nhận đủ thông tin</div>
+        </article>
+      </div>
+      <p class="note">Không bao gồm: chạy quảng cáo, đăng bài thay shop, trả lời tin nhắn khách thay shop, quay hình mới, thuê người mẫu hoặc KOC. Shop tự gửi ảnh/clip và thông tin thật về sản phẩm. Thanh toán chuyển khoản.</p>
+    </div>
+  </section>
+
+  <section id="bai-mau" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Bài mẫu</span>
+        <h2>Ba bài Facebook mẫu cho ba ngành</h2>
+        <p class="lead">Các shop dưới đây là shop giả định để minh họa cách viết. Tên shop, giá và ưu đãi trong ngoặc vuông sẽ thay bằng thông tin thật của shop khi làm đơn.</p>
+      </div>
+      <div class="samples">
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">B</div>
+            <div><div class="name">Bún riêu cô Hạnh</div><div class="sub">Quán ăn · shop giả định</div></div>
+            <span class="badge">Bài mẫu minh họa</span>
+          </div>
+          <div class="post-body">Sáng nay trời se lạnh, mình lại thấy thèm một bát bún riêu nóng.
+
+Nồi riêu bên quán ninh từ sáng sớm, nước dùng chua dịu, có gạch cua và đậu phụ chiên. Ăn kèm rau sống, thêm chút mắm tôm nếu bạn thích đậm vị.
+
+Quán mở từ [giờ mở cửa] đến [giờ đóng cửa].
+Một bát: [giá]đ.
+
+Bạn ghé quán ăn tại chỗ, hoặc nhắn tin đặt mang về, quán chuẩn bị sẵn cho bạn qua lấy nhé.
+📍 [Địa chỉ quán]</div>
+          <div class="post-foot">Gợi ý ảnh: bát bún riêu chụp từ trên xuống, thấy rõ gạch cua và rau.</div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">M</div>
+            <div><div class="name">Mộc Spa</div><div class="sub">Spa · chăm sóc da · shop giả định</div></div>
+            <span class="badge">Bài mẫu minh họa</span>
+          </div>
+          <div class="post-body">Làm việc cả tuần, da xỉn đi lúc nào không hay. Cuối tuần này, dành cho mình một buổi chăm da nhẹ nhàng nhé.
+
+Buổi chăm sóc da cơ bản tại Mộc Spa gồm [các bước spa xác nhận, ví dụ: làm sạch, tẩy tế bào chết, đắp mặt nạ, massage mặt], khoảng [thời lượng] phút, trong phòng riêng yên tĩnh.
+
+Giá: [giá]đ / buổi.
+Khung giờ cuối tuần hay kín lịch, bạn nhắn trước để spa giữ chỗ giúp nhé.
+
+📩 Nhắn tin cho spa để đặt lịch.
+📍 [Địa chỉ spa]</div>
+          <div class="post-foot">Không dùng câu hứa hẹn về hiệu quả điều trị. Gợi ý ảnh: phòng spa hoặc khay sản phẩm chăm sóc da.</div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <div class="avatar" aria-hidden="true">L</div>
+            <div><div class="name">Mai Linen</div><div class="sub">Thời trang nữ · shop giả định</div></div>
+            <span class="badge">Bài mẫu minh họa</span>
+          </div>
+          <div class="post-body">Trời nóng mà vẫn muốn mặc gọn gàng, chỉn chu thì một chiếc váy mặc lên là xong luôn.
+
+Váy linen suông của Mai Linen: vải linen pha cotton [tỉ lệ] mềm thoáng, dáng dài qua gối, có túi hai bên. Ba màu dễ mặc: kem, xanh rêu, nâu đất. Đi làm, đi cà phê hay đi chơi cuối tuần đều hợp.
+
+Size S / M / L, bảng size ở ảnh cuối.
+Bạn nhắn chiều cao và cân nặng, shop gợi ý size giúp nhé.
+Giá: [giá]đ.
+
+Linen có nếp nhăn tự nhiên, đó là nét riêng của chất vải này.</div>
+          <div class="post-foot">Gợi ý ảnh: 3 ảnh 3 màu + 1 ảnh bảng size.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Kịch bản video ngắn</span>
+        <h2>Video 30 giây cho hộp cơm giữ nhiệt</h2>
+        <p class="lead">Kịch bản chia sẵn từng cảnh để shop quay theo bằng điện thoại, hoặc để mình dựng từ ảnh/clip shop gửi bằng công cụ dựng video.</p>
+      </div>
+      <div class="script-box">
+        <span class="badge">Bài mẫu minh họa</span>
+        <h3 style="margin-top:10px">Bếp Nhà Lan (shop giả định) · Hộp cơm giữ nhiệt 3 ngăn · dọc 9:16 · 30 giây</h3>
+        <p style="margin:0"><strong>Thông điệp chính:</strong> cơm nhà mang đi làm vẫn gọn gàng, mỗi món nằm riêng một ngăn.<br>
+        <strong>Nguyên liệu cần có:</strong> clip hoặc ảnh hộp cơm khi mở nắp, khi chia món, khi đóng nắp, cả bộ kèm túi và muỗng đũa. Nếu shop chưa có clip, có thể dùng ảnh tĩnh có hiệu ứng chuyển động nhẹ.</p>
+      </div>
+          <div class="scenes">
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 1</span><strong>0–3s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Cận cảnh mở nắp hộp cơm, hơi nóng bốc lên.</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">Cơm trưa mang đi làm hay bị gì?</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Mang cơm đi làm mà hay gặp mấy chuyện này?” Nhạc nền nhẹ, vui.</dd>
+            <dt>Gợi ý dựng</dt><dd>Mở bằng cảnh gần, chữ to ở giữa, hiện ngay giây đầu.</dd>
+          </dl>
+        </article>
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 2</span><strong>3–8s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Ba cảnh ngắn cắt nhanh: cơm bị nguội, hộp bị nghiêng, món lẫn vào nhau (dùng ảnh minh họa).</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">Cơm nguội · Canh đổ · Món lẫn mùi</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Cơm nguội, canh đổ, món lẫn mùi.” Mỗi chữ hiện kèm một tiếng “tách”.</dd>
+            <dt>Gợi ý dựng</dt><dd>Mỗi cảnh khoảng 1,5 giây, chuyển cảnh nhanh.</dd>
+          </dl>
+        </article>
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 3</span><strong>8–15s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Tay cho cơm, món mặn và canh vào từng ngăn riêng.</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">3 ngăn riêng: cơm · món mặn · canh</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Hộp ba ngăn chia sẵn từng món, món nào nằm đúng chỗ món đó.”</dd>
+            <dt>Gợi ý dựng</dt><dd>Quay từ trên xuống, ánh sáng tự nhiên. Chữ đặt ở phía trên, không che tay.</dd>
+          </dl>
+        </article>
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 4</span><strong>15–21s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Đóng nắp, nghiêng nhẹ hộp sang hai bên.</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">Nắp đậy kín từng ngăn</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Nắp đậy kín, mang trong túi cũng yên tâm.”</dd>
+            <dt>Gợi ý dựng</dt><dd>Quay chậm lại một chút ở đoạn nghiêng hộp.</dd>
+          </dl>
+        </article>
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 5</span><strong>21–26s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Cả bộ: hộp, túi đựng, muỗng đũa đặt cạnh nhau.</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">Dung tích 1,2L · Kèm túi + muỗng đũa</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Hộp một phẩy hai lít, có sẵn túi đựng và muỗng đũa.”</dd>
+            <dt>Gợi ý dựng</dt><dd>Chỉ ghi thông số shop xác nhận; không ghi số giờ giữ nhiệt nếu chưa có công bố.</dd>
+          </dl>
+        </article>
+        <article class="scene">
+          <div class="scene-time"><span>Cảnh 6</span><strong>26–30s</strong></div>
+          <dl>
+            <dt>Hình ảnh</dt><dd>Hộp cơm đặt trong túi tote, người cầm đi làm (hoặc ảnh sản phẩm trên nền sạch).</dd>
+            <dt>Chữ trên màn hình</dt><dd class="onscreen">Giá [giá]đ · Nhắn shop để chọn màu</dd>
+            <dt>Lời đọc / âm thanh</dt><dd>Lời đọc: “Nhắn shop để chọn màu bạn thích nhé.” Nhạc nhỏ dần.</dd>
+            <dt>Gợi ý dựng</dt><dd>Giữ khung cuối 2 giây để người xem kịp đọc giá và lời mời.</dd>
+          </dl>
+        </article>
+      </div>
+      <p class="note">Gợi ý caption khi đăng: “Cơm nhà mang đi làm, 3 ngăn riêng, mỗi món một chỗ 🍱 Kèm túi và muỗng đũa. Nhắn shop để chọn màu nha!” Kèm 3–5 hashtag theo ngành, ví dụ #hopcomgiunhiet #comvanphong #dogiadung.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cách làm việc</span>
+        <h2>Bốn bước, shop không mất nhiều thời gian</h2>
+      </div>
+      <ol class="steps">
+        <li><strong>Nhắn tin</strong><span>Shop kể mình bán gì, cần loại nội dung nào.</span></li>
+        <li><strong>Gửi thông tin</strong><span>Ảnh sản phẩm và thông tin thật: giá, chất liệu, size, cách dùng…</span></li>
+        <li><strong>Nhận bản nháp</strong><span>Mình gửi bài theo đúng hẹn của gói đã chọn.</span></li>
+        <li><strong>Góp ý và nhận bài</strong><span>Shop góp ý, mình sửa trong số vòng của gói rồi gửi bản cuối.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow">Về mình</span>
+        <h2>Lê Xuân Tuấn Anh</h2>
+        <p>Mình viết lách được hơn 3 năm, hiện ở Thanh Hóa và nhận làm online cho shop trên toàn quốc. Mình thích viết những bài rõ ràng, gần gũi, để khách đọc xong biết ngay sản phẩm có gì và cần làm gì tiếp.</p>
+        <p>Khi viết, mình có dùng công cụ AI để soạn nhanh, sau đó tự đọc lại, sửa theo giọng của shop và đối chiếu với thông tin shop gửi.</p>
+      </div>
+      <div class="honest">
+        <h3>Mình nói trước cho rõ</h3>
+        <ul>
+          <li>Mình mới bắt đầu nhận viết cho shop, nên chưa có đánh giá của khách cũ. Shop cứ xem bài mẫu, hoặc nhắn mình để trao đổi trước khi đặt.</li>
+          <li>Mình không hứa bài viết sẽ ra bao nhiêu đơn, vì còn tùy giá, ảnh và hàng của shop. Mình cam kết giao đúng số bài, đúng hạn và đúng thông tin shop gửi.</li>
+          <li>Mình không tự thêm thông số, chứng nhận hay đánh giá mà shop chưa xác nhận.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="lien-he">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Shop muốn xem bài viết riêng cho sản phẩm của mình?</h2>
+        <p>Nhắn mình tên shop và một sản phẩm shop đang bán. Mình sẽ trao đổi xem nên làm gói nào cho hợp.</p>
+        <div class="btn-row">
+          <a class="btn btn-zalo" href="https://zalo.me/0328741357" target="_blank" rel="noopener">Nhắn Zalo 0328 741 357</a>
+          <a class="btn btn-light" href="mailto:xuananhasm@gmail.com?subject=C%E1%BA%A7n%20vi%E1%BA%BFt%20n%E1%BB%99i%20dung%20cho%20shop">Gửi email</a>
+        </div>
+        <div class="contact-lines">Zalo / SĐT: <a class="plain" href="tel:+84328741357">0328 741 357</a> · Email: <a class="plain" href="mailto:xuananhasm@gmail.com">xuananhasm@gmail.com</a><br>Thanh Hóa · Nhận làm online toàn quốc</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Lê Xuân Tuấn Anh · Các bài mẫu trên trang là bài mẫu minh họa, shop trong bài là shop giả định.</div>
+</footer>
+
+<script>
+  (function(){
+    var btn = document.querySelector('.menu-btn');
+    var menu = document.getElementById('menu');
+    if(!btn || !menu) return;
+    btn.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+    });
+  })();
+</script>
+</body>
+</html>
